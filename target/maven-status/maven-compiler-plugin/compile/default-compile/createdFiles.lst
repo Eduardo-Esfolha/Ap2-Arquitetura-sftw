@@ -1,0 +1,11 @@
+adapters\DatabaseStorage.class
+adapters\PersistInterface.class
+domain\EntityInterface.class
+service\BaseService.class
+domain\Price.class
+Main.class
+service\PriceService.class
+service\ServiceInterface.class
+service\ProductService.class
+utils\GenerateValue.class
+domain\Product.class
